@@ -18,4 +18,4 @@ I'm moving my tools and research into the open. The first projects are landing h
 
 ## Get in touch
 
-The best way to reach me is through an issue or discussion on any of my repositories.
+Email me at [admin@prvso.com](mailto:admin@prvso.com), or open an issue on any of my repositories.
